@@ -330,6 +330,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 - **Nix**: [packages/reasonix/package.nix](packages/reasonix/package.nix)
 
 </details>
+<details>
+<summary><strong>swival</strong> - Small, powerful, open-source CLI coding agent that works with open models</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://swival.dev/
+- **Usage**: `nix run github:numtide/llm-agents.nix#swival -- --help`
+- **Nix**: [packages/swival/package.nix](packages/swival/package.nix)
+
+</details>
 
 ### AI Assistants
 
