@@ -18,14 +18,14 @@ let
 in
 python3.pkgs.buildPythonApplication rec {
   pname = "swival";
-  version = "1.0.29";
+  version = "1.0.30";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "swival";
     repo = "swival";
     tag = version;
-    hash = "sha256-Zs9YGteNyIFM+UvRfLLwkeZce4rVNpNGu3ncq+CZ41o=";
+    hash = "sha256-HKHcSyyCltkklSSxjVSgfujJQ6Np4AjwbrTuYivEhnI=";
   };
 
   build-system = with python3.pkgs; [
